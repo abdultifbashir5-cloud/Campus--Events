@@ -1,0 +1,45 @@
+[
+    {
+        "id":1,
+        "name":"Technology Innovation Day",
+        "category": "Technology",
+        "date":"2027-01-20",
+        "price": 1,
+        "availableTickets":100,
+        "description": "A day of technogy exhibitions and innovative."
+        
+        
+    },
+    {
+        "id": 2,
+        "name":"Cultural Festival",
+        "category":"Technology",
+        "date":"2027-02-10",
+        "venue": "University Main Hall",
+        "price": 100,
+        "availableTickets": 150,
+        "description":"Celebration diffferent cultures through music and dance"
+    },
+    {
+        "id":3,
+        "name": "Career Development Seminar",
+        "category": "Education",
+        "date":"2027-02-25",
+        "venue": "Lecturer Theatre",
+        "price": 50,
+        "availableTickets":80,
+        "description":"Learn  about carreer opportunities and professionalgrowth"
+        
+    },
+    { "id": 4,
+    "name":"Sport Day",
+"category":"Sports",
+"date":"2027-03-15",
+"venue":"University SportS FIeld",
+"price":100,
+"availableTickets":"Participate in exciting Campus sporting activities"
+
+
+    }
+    
+]

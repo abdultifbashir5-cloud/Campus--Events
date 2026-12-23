@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Campus Events Ticket</title>
+</head>
+<link rel="stylesheet" href="style.css">
+<body>
+    <header>
+        <h1>Book Your Ticket</h1>
+        <p>Preserve your place at a campus</p>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="booking.html">Book Ticket</a>
+        <a href="bookings.html">My Bookings</a>
+    </nav>
+    <main class="container">
+        <h2>
+            Ticket Booking Form
+        </h2>
+        <form action="#" id="bookingForm">
+
+    <label for="customerName">Full name</label>
+    <input type="text" id="customerName"
+        placeholder="Enter your full name" required>
+
+    <label for="email">Email address</label>
+    <input type="email" id="email"
+        placeholder="Enter your email address" required>
+
+    <label for="phone">M-Pesa Phone Number</label>
+    <input type="tel" id="phone"
+        placeholder="2547XXXXXXXX" required>
+
+    <label for="eventSelect">Select Events</label>
+    <select id="eventSelect" required>
+        <option value="">Choose an event</option>
+    </select>
+
+    <label for="ticketQuantity">Number of tickets</label>
+    <input type="number" id="ticketQuantity"
+        min="1" value="1" required>
+
+    <p id="availableSeats"></p>
+
+    <button type="submit">Pay with M-Pesa</button>
+
+</form>
+
+<div id="bookMessage"></div>
+        
+        <div id="bookMessage"></div>
+    </main>
+    <footer>
+        <p>
+            &copy; BASHIR  A.K.A  NATAILANTIH
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
