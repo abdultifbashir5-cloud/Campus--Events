@@ -283,12 +283,14 @@ app.post("/callback", async (req, res) => {
         } else {
            const updateResult = await pool.query(
     `UPDATE bookings
-     SET status = 'paid', receipt = $1
-     WHERE checkout_request_id = $2`,
-    [receipt || null, checkoutRequestID]
+     SET status = 'failed'
+     WHERE checkout_request_id = $1`,
+    [checkoutRequestID]
 );
 
 console.log("Payment successful:", receipt);
+            console.log("Bookings updated:", updateResult.rowCount);
+console.log("Checkout ID:", checkoutRequestID);
 console.log("Bookings updated:", updateResult.rowCount);
 console.log("Checkout ID:", checkoutRequestID); 
 
