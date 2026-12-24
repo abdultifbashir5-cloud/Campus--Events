@@ -16,7 +16,7 @@
         "category":"Technology",
         "date":"2027-02-10",
         "venue": "University Main Hall",
-        "price": 100,
+        "price": 2,
         "availableTickets": 150,
         "description":"Celebration diffferent cultures through music and dance"
     },
@@ -26,7 +26,7 @@
         "category": "Education",
         "date":"2027-02-25",
         "venue": "Lecturer Theatre",
-        "price": 50,
+        "price": 3,
         "availableTickets":80,
         "description":"Learn  about carreer opportunities and professionalgrowth"
         
@@ -36,7 +36,7 @@
 "category":"Sports",
 "date":"2027-03-15",
 "venue":"University SportS FIeld",
-"price":100,
+"price": 4,
 "availableTickets":"Participate in exciting Campus sporting activities"
 
 
